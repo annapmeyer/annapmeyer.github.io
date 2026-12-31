@@ -73,18 +73,18 @@ Your grade will be calculated from the following table.  The columns correspond 
 * Prep: The number of pre-class preparation assignments that you complete on time. 
 * Projects: The number of projects that you satisfy the core requirements for. 
 
-| Grade | LO (core) | LO (adv) | Prep | Project | 
+| Grade | LO (core) | LO (adv) | Prep | Project (core) | 
 | ----- | --------- | -------- | ---- | ----------- |
-| A     | 20 | 12 | 22 | 8 | 8* |
-| A-    | 20 | 10 | 16 | 8 | 7* |
-| B+    | 19 | 9 | 20 | 7 | 7 |
-| B     | 19 | 7 | 16 | 7 | 6 |
-| B-    | 19 | 6 | 12 | 6 | 4 |
-| C+    | 18 | 4 | 16 | 6 | 4 |
-| C     | 18 | 0 | 12 | 5 | 0 |
-| C-    | 18 | 0 | 8 | 4 | 0 |
-| D+    | 15 | 0 | 12 | 4 | 0 |
-| D     | 15 | 0 | 0 | 4 | 0 |
+| A     | 20 | 12 | 22 | 8(*) |
+| A-    | 20 | 10 | 16 | 8(*) |
+| B+    | 19 | 9 | 20 | 7 |
+| B     | 19 | 7 | 16 | 7 |
+| B-    | 19 | 6 | 12 | 6 |
+| C+    | 18 | 4 | 16 | 6 |
+| C     | 18 | 0 | 12 | 5 |
+| C-    | 18 | 0 | 8 | 4 |
+| D+    | 15 | 0 | 12 | 4 |
+| D     | 15 | 0 | 0 | 4 |
 
 Additional criteria for A, A- (*): you need to also satisfy the advanced requirements on 7 projects for an A, and on 6 projects for an A-. 
 
