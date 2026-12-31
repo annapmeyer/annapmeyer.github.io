@@ -3,6 +3,8 @@ layout: singlefull
 permalink: /teaching/cs201winter27/kotlinScavengerHunt.html
 ---
 
+[Back to course schedule](schedule.html)
+
 # Kotlin Scavenger Hunt
 Today's lab is meant to get you started with reading and running Kotlin code. You'll create your own reference sheet about how to do basic tasks in Kotlin.
 
@@ -16,9 +18,9 @@ Regardless, learning your second programming language is a different experience 
 ## Getting started
 I've written some code in Python and Kotlin. Follow these steps to get started (ask Anna or the prefect for help if you get stuck!)
 1. Log into the lab computer and [mount COURSES](https://stolafcarleton.teamdynamix.com/TDClient/3356/Portal/KB/Article/152558/2025-26-Workflow-in-Olin308-and-Olin310-Labs) -- but ignore the steps about VSCodium, as we'll be using a difference IDE in this class. 
-2. Download this [zip file]() and double-click it to unzip it. Then, move the folder called `ScavengerHunt` into your `STUWORK/username` folder.
+2. Download this [zip file](https://annapmeyer.github.io/files/cs201winter27/ComparingPythonKotlin.zip) and double-click it to unzip it. Then, move the folder called `ComparingPythonKotlin` into your `STUWORK/username` folder.
 4. Open IntelliJ (click the "Apps" icon on the bottom toolbar, and then search for it). 
-5. Open the `ScavengerHunt` folder in IntelliJ via this pathway in the top menu: `File`-->`Open`. 
+5. Open the `ComparingPythonKotlin` folder in IntelliJ via this pathway in the top menu: `File`-->`Open`. 
 
 ## Part 1: Basics
 1. How do you write comments in Kotlin? Find examples of, and write down the syntax for both single-line and multi-line comments.

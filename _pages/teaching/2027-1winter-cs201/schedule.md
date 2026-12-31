@@ -3,8 +3,6 @@ layout: singlefull
 permalink: /teaching/cs201winter27/schedule.html
 ---
 
-# CS 201 Schedule
-
 [Link to syllabus](syllabus.html)
 
 | Date      | Class prep assignment | In class             | Project out  | Project due  |
