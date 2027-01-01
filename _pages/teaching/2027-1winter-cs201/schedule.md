@@ -10,7 +10,7 @@ permalink: /teaching/cs201winter27/schedule.html
 | Date      | Class prep assignment | In class             | Project out  | Project due  |
 |-----------|----------------------|----------------------|---------------|---------------|
 | **Week 1 - Intro to Kotlin** | | | | |
-| 1/4 | [Kotlin basics](day1.html) | [Kotlin scavenger hunt](kotlinScavengerHunt.html)| P1: Lunar Lander | |
+| 1/4 | [Kotlin basics](day1.html) | [Kotlin scavenger hunt](kotlinScavengerHunt.html)| P1: [Lunar Lander](lunarLander.html) | |
 | 1/6 | [Kotlin functions](day2.html) | [Kotlin Basics lab](kotlinBasics.html) | | |
 | 1/8 | Kotlin classes and null safety | Classes worksheet |               |               |
 | **Week 2 - Runtime analysis** | | | | |

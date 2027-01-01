@@ -38,7 +38,7 @@ You will satisfy the advanced learning objectives for this project if:
 * You provide a reflection at the end of your program. 
 
 ## Getting started 
-Mount the COURSES drive and navigate to your STUWORK folder. Download the [starter code](), unzip it, and copy the `lunarLander` folder to your STUWORK folder. Open the `lunarLander` folder in IntelliJ. If you need a refresher on how to complete these steps, refer back to the [in-class lab](kotlinScavengerHunt.html) from the first day of class.
+Mount the COURSES drive and navigate to your STUWORK folder. Download the [starter code](https://annapmeyer.github.io/files/cs201winter27/lunarLander.zip), unzip it, and copy the `lunarLander` folder to your STUWORK folder. Open the `lunarLander` folder in IntelliJ. If you need a refresher on how to complete these steps, refer back to the [in-class lab](kotlinScavengerHunt.html) from the first day of class.
 
 ### Building your code with Maven
 The project uses Maven, which adds an extra layer around the normal `kotlinc`+`kotlin` commands that we use to run a program. For this project, you can use the following commands in a terminal to execute your code (note that you must be in the top level `lunarLander` folder for these to work). 
@@ -89,7 +89,7 @@ val lander4 = LunarLander()
 
 * `status()` determines the condition of the lander:
    1. If the altitude is greater than 0, `status` should return the string "in flight"
-   2. Otherwise, this means the lander has hit the moon. `status` should return the string `crashed` if the velocity is greater than or equal to 5, and the string `landed` otherwise. 
+   2. Otherwise, this means the lander has hit the moon. `status` should return the string "crashed" if the velocity is greater than or equal to 5, and the string "landed" otherwise. 
 
 After completing these steps, you can run the Maven tests as described under the Getting Started header. 
 
@@ -162,12 +162,12 @@ Welcome to Lunar Lander! How many players? 1
 ```
 
 ## Part 3: Two player simulation
-To satisfy the advanced learning requirements for this assignment, you should modify `main` so that it supports a two-player game as well (as for `1` or `2` as input from the user before beginning game play). If the player chooses `1`, the game should operate as above. But if they choose `2`, your code should create two `LunarLander` objects each controlled by different users and each descending to the moon independently. The two players will altenrate back and forth until something triggers the end of game (either one player wins by landing successfully, or loses by crash landing). 
+To satisfy the advanced learning requirements for this assignment, you should modify `main` so that it supports a two-player game as well (ask the user to input `1` or `2` before beginning game play). If the player chooses `1`, the game should operate as above. But if they choose `2`, your code should create two `LunarLander` objects each controlled by different users and each descending to the moon independently. The two players will altenrate back and forth until something triggers the end of game (either one player wins by landing successfully, or loses by crash landing). 
 
 ## Extra notes
 
 ### Collaboration statement and reflection
-Make sure to include a collaboration/references statement that includes details about (1) any real people who helped you on this assignment, and what hte nature of that help was and (2) any outside sources you consulted. For (2) please include URLS for static websites, prompts for questions answered by AI, or links to AI chats if it was an ongoing conversation. 
+Make sure to include a collaboration/references statement that includes details about (1) any real people who helped you on this assignment, and what the nature of that help was and (2) any outside sources you consulted. For (2) please include URLs for static websites, prompts for questions answered by AI, or links to AI chats if it was an ongoing conversation. 
 
 You should also answer the following reflection questions:
 1. Where there any particular issues or challenges you dealt with while completing this assignment? `1-2 sentences is fine.
@@ -203,10 +203,13 @@ Here are some example reflections:
 This is not meant to be an exhaustive list of good coding style, but in this assignment graders will be checking whether:
 * Each member function has a comment describing what it does. Blocks of code that are more than a few lines long have a short description of what they do, too. 
 * Variables have descriptive and meaningful names (e.g., `number` and `thing` are not descriptive; nor are `i` and `j` unless they're being used as indices in a loop). 
-* Horizontal whitespace and indentation (e.g., matching curly braces as a consistent indentation level) is consistent.
+* Horizontal whitespace and indentation (e.g., matching curly braces at a consistent indentation level) is consistent.
 * Vertical whitespace (e.g., blank lines between logical chunks of code) is consistent
-* There are no extra print statements or old commented-out code
-* Computations are efficient (e.g., where there are computations in a loop that could be done after the loop instead)
+* There are no extra print statements or old commented-out lines of code
+* Computations are efficient (e.g., no computations in a loop that could be done after the loop instead)
 
 ### Project submission
 Submit `LunarLander.kt` to Gradescope. 
+
+### Anna's acknowledgements
+I adapted this assignment from Dave Musicant's teaching materials. 
